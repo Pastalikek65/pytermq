@@ -20,6 +20,8 @@ pytermq retry 1
 
 Single file `~/.cache/pytermq/queue.db` (or `$XDG_CACHE_HOME/pytermq/queue.db`), WAL, `0700`. Works offline, survives reboot.
 
+![demo](https://raw.githubusercontent.com/Pastalikek65/pytermq/main/demo.gif)
+
 ## Why
 
 Termux kills background jobs when you swipe away. `pytermq` keeps them in SQLite and lets you retry with one command. No Redis, no Docker, no systemd.

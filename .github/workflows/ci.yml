@@ -15,6 +15,7 @@ jobs:
         with:
           python-version: '3.11'
           cache: 'pip'
-      - run: pip install pytest requests
-      - run: pytest -q
+      - run: pip install pytest pytest-cov requests pip-audit
+      - run: pytest -q --cov=pytermq --cov-report=term-missing
+      - run: pip-audit --desc || true
       - run: python -m pytermq --help
